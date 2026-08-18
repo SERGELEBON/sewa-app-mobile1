@@ -1,0 +1,16 @@
+export const Colors = {
+  navyDark: '#0A1628',
+  navyDarker: '#0D1B2A',
+  charcoal: '#111827',
+  charcoalLight: '#1F2937',
+  gold: '#D4AF37',
+  goldLight: '#F5C842',
+  goldDark: '#B8941F',
+  blueRoyal: '#2563EB',
+  blueRoyalDark: '#1E3A8A',
+  blueAccent: '#3B82F6',
+  white: '#FFFFFF',
+  grayLight: '#9CA3AF',
+  grayMedium: '#6B7280',
+  grayDark: '#4B5563',
+} as const;
